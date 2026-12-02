@@ -5,7 +5,7 @@ Website for **Puckkoll**, an iPhone and iPad app for following SHL, SDHL and Hoc
 Live site: https://idrewn.github.io/puckkoll-site/
 
 - [Home](https://idrewn.github.io/puckkoll-site/)
-- [App Store](https://apps.apple.com/se/app/puckkoll/id6828416510)
+- [App Store](https://apps.apple.com/se/app/puckkoll/id6828416510?pt=118449401&ct=github&mt=8)
 - [Privacy policy](https://idrewn.github.io/puckkoll-site/privacy.html) · [Integritetspolicy](https://idrewn.github.io/puckkoll-site/integritet.html)
 - [Support](https://idrewn.github.io/puckkoll-site/support.html)
 
