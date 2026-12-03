@@ -22,7 +22,7 @@
   <article class="prose">
     <p class="eyebrow">Integritet</p>
   <h1>Integritetspolicy</h1>
-    <p class="meta">Puckkoll &middot; Senast uppdaterad 23 november 2026 &middot; <a href="privacy.html">English</a></p>
+    <p class="meta">Puckkoll &middot; Senast uppdaterad 3 december 2026 &middot; <a href="privacy.html">English</a></p>
 
     <p><strong>Puckkoll har inga konton, ingen reklam, inga analysverktyg från andra och ingen spårning.</strong> Appen vet inte vem du är. Det mesta som appen känner till finns kvar på din telefon. En liten server som jag driver skickar notiserna och sparar bara det som behövs för det. Här står exakt vad, och varför.</p>
 
@@ -90,6 +90,19 @@
       <li><strong>Kalender:</strong> enbart skrivåtkomst, och bara när du väljer att lägga till en match. Puckkoll kan lägga till en händelse men läser aldrig din kalender.</li>
       <li><strong>Bilder:</strong> ingen. Se ovan om bildväljaren.</li>
       <li>Appen använder inte din plats, mikrofon, kamera eller dina kontakter.</li>
+    </ul>
+
+    <h2 id="android">Puckkoll för Android</h2>
+    <p>Android-appen skickar i stort sett samma sak som iPhone-appen, med de här skillnaderna:</p>
+    <ul>
+      <li><strong>På telefonen:</strong> dina val (liga, följda lag, utseende, spoilerfritt läge, notisval och de matcher du valt att visa resultatet för) och en kopia av senaste schemat. Egna lagbilder du väljer ur bildbiblioteket sparas bara på telefonen. Android kan säkerhetskopiera appens data till ditt Google-konto med Androids egen säkerhetskopiering, som styrs av telefonens inställningar.</li>
+      <li><strong>Matchdata:</strong> telefonen hämtar schema, resultat, tabeller och spelarstatistik direkt från SHL:s, SDHL:s och HockeyAllsvenskans webbplatser. De ser då telefonens IP-adress, precis som när du besöker dem i en webbläsare.</li>
+      <li><strong>Notiser (valfritt):</strong> först när du själv slår på notiser hämtar appen en push-adress från Googles tjänst Firebase Cloud Messaging och skickar den till Puckkoll-servern tillsammans med den slumpade telefonidentiteten, lagen du följer, dina notisval och språk. Då kan servern skicka mål, pucksläpp och slutresultat till just din telefon. När du slår av notiserna meddelas servern och adressen tas bort. Notistexterna levereras via Google.</li>
+      <li><strong>Tipset och kommentarer:</strong> fungerar och sparas som beskrivs ovan. Du lämnar Tipset i appen, och då tas dina tips, ditt gruppmedlemskap och dina kommentarer bort från servern.</li>
+      <li><strong>QR-skanning:</strong> koden läses av Googles kodskanner (Google Play-tjänster) på telefonen. Appen får bara textens innehåll, ingen bild, och behöver inget kameratillstånd.</li>
+      <li><strong>Kalender:</strong> knappen <em>Lägg i kalendern</em> öppnar din kalenderapp med händelsen ifylld. Puckkoll läser aldrig din kalender.</li>
+      <li><strong>Behörigheter:</strong> internet och notiser (bara om du tillåter dem). Ingen plats, kamera, mikrofon, kontakter eller bilder.</li>
+      <li><strong>Reklam, spårning, konton och analys:</strong> ingen. Appen innehåller inga reklam- eller analys-SDK:er och använder inte telefonens reklam-ID.</li>
     </ul>
 
     <h2>Dina rättigheter</h2>

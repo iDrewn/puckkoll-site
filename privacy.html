@@ -22,7 +22,7 @@
   <article class="prose">
     <p class="eyebrow">Privacy</p>
   <h1>Privacy policy</h1>
-    <p class="meta">Puckkoll &middot; Last updated 23 November 2026 &middot; <a href="integritet.html">Svenska</a></p>
+    <p class="meta">Puckkoll &middot; Last updated 3 December 2026 &middot; <a href="integritet.html">Svenska</a></p>
 
     <p><strong>Puckkoll has no accounts, no ads, no third-party analytics and no tracking.</strong> It does not know who you are. The app keeps most of what it knows on your phone. A small server that I run sends the notifications, and it stores only what it needs to do that. This page says exactly what, and why.</p>
 
@@ -90,6 +90,19 @@
       <li><strong>Calendar:</strong> write-only access, only when you choose to add a game. Puckkoll can add an event but never reads your calendar.</li>
       <li><strong>Photos:</strong> none. See above about the photo picker.</li>
       <li>The app does not use your location, microphone, camera or contacts.</li>
+    </ul>
+
+    <h2 id="android">Puckkoll for Android</h2>
+    <p>The Android app sends roughly the same as the iPhone app, with these differences:</p>
+    <ul>
+      <li><strong>On the phone:</strong> your choices (league, followed teams, appearance, spoiler-free mode, notification choices and the games whose result you chose to show) and a copy of the latest schedule. Team pictures you pick from the photo library stay on the phone only. Android may back up the app's data to your Google account through Android's own backup, which the phone's settings control.</li>
+      <li><strong>Game data:</strong> the phone fetches schedule, results, tables and player statistics directly from the websites of the SHL, SDHL and HockeyAllsvenskan. They then see the phone's IP address, just as when you visit them in a browser.</li>
+      <li><strong>Notifications (optional):</strong> only when you turn on notifications yourself does the app get a push address from Google's service Firebase Cloud Messaging and send it to the Puckkoll server together with the random phone identity, the teams you follow, your notification choices and language. The server can then send goals, puck drop and final scores to your phone. When you turn notifications off the server is told and the address is deleted. The notification texts are delivered through Google.</li>
+      <li><strong>Tipset and comments:</strong> work and are stored as described above. You leave Tipset in the app, which removes your tips, group membership and comments from the server.</li>
+      <li><strong>QR scanning:</strong> the code is read by Google's code scanner (Google Play services) on the phone. The app only gets the text of the code, no picture, and needs no camera permission.</li>
+      <li><strong>Calendar:</strong> the <em>Add to calendar</em> button opens your calendar app with the event filled in. Puckkoll never reads your calendar.</li>
+      <li><strong>Permissions:</strong> internet and notifications (only if you allow them). No location, camera, microphone, contacts or photos.</li>
+      <li><strong>Ads, tracking, accounts and analytics:</strong> none. The app contains no ad or analytics SDKs and does not use the phone's advertising ID.</li>
     </ul>
 
     <h2>Your rights</h2>
